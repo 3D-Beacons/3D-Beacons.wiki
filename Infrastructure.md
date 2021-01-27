@@ -26,6 +26,8 @@ There is also an installable Python package in this repository which provides ut
 
 The 3D-Beacons Hub API is an integrator that makes API requests to Beacon APIs and collates, ranks and exposes data. The Hub API is using the 3D-Beacons Registry to look up which Beacons support what API endpoint.
 
+The 3D-Beacons Hub API is currently [available here](https://wwwdev.ebi.ac.uk/pdbe/pdbe-kb/3dbeacons-hub-api/docs#).
+
 ## 3D-Beacons Client ([GitHub repository](https://github.com/3D-Beacons/3d-beacons-client))
 
 The 3D-Beacons Client is a stand-alone tool that can parse structural model files as input (.pdb and .mmcif formats), and can expose the data according to the API specifications defined at the [3D-Beacons SwaggerHub](https://app.swaggerhub.com/apis/3dbeacons/3D-Beacons/0.4.0). The 3D-Beacons Hub can then retrieve the exposed data and collate it with the data from all the other data providers. 
