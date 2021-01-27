@@ -2,7 +2,7 @@
 
 ### Table of Contents
 
-* Introduction
+* [[Introduction]]
 * Project Information
 * Participant Resources
 * Infrastructure
