@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/3D-Beacons/3d-beacons-documentation/main/assets/3d-beacons-logo-with-text.png)
