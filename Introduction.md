@@ -1,3 +1,5 @@
+[[Home]] > **Introduction**
+
 # Introduction
 
 3D-Beacons is an open collaboration between providers of macromolecular structure models. The goal of this 
