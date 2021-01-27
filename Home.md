@@ -4,5 +4,5 @@
 
 * [[Introduction]]
 * [[Project Information]]
-* Participant Resources
+* Participating Data Providers
 * Infrastructure
